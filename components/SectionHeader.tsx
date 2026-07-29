@@ -10,17 +10,17 @@ export default function SectionHeader({
   description,
 }: SectionHeaderProps) {
   return (
-    <div className="mx-auto mb-16 max-w-3xl px-6 text-center">
-      <p className="mb-4 text-sm font-medium uppercase tracking-[0.35em] text-[#B08D57]">
+    <div className="mx-auto mb-16 max-w-4xl text-center">
+      <p className="mb-3 text-sm font-medium uppercase tracking-[0.35em] text-[#B08D57]">
         {eyebrow}
       </p>
 
-      <h2 className="mb-6 text-4xl font-serif leading-tight text-white md:text-5xl lg:text-6xl">
+      <h2 className="mb-6 font-serif text-4xl leading-tight text-white md:text-5xl lg:text-6xl">
         {title}
       </h2>
 
       {description && (
-        <p className="mx-auto max-w-2xl text-lg leading-8 text-gray-300">
+        <p className="text-lg leading-8 text-gray-300">
           {description}
         </p>
       )}
