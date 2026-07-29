@@ -1,3 +1,7 @@
+import Container from "./Container";
+import Section from "./Section";
+import SectionHeader from "./SectionHeader";
+
 export default function WhyChoose() {
   const features = [
     {
@@ -33,25 +37,13 @@ export default function WhyChoose() {
   ];
 
   return (
-    <section className="bg-[#1F1F1F] py-24">
-      <div className="mx-auto max-w-7xl px-6">
-        <div className="mb-16 text-center">
-          <p className="mb-3 text-sm uppercase tracking-[0.3em] text-[#B08D57]">
-            Why Choose Us
-          </p>
-
-          <h2 className="mb-6 text-4xl font-serif text-white md:text-5xl">
-            Built on Quality.
-            <br />
-            Trusted for Craftsmanship.
-          </h2>
-
-          <p className="mx-auto max-w-3xl text-lg text-gray-300">
-            Every project is completed with care, precision and attention to
-            detail. Whether it's a full bathroom renovation or a simple
-            splashback, the same high standards apply.
-          </p>
-        </div>
+    <Section className="bg-[#1F1F1F]">
+      <Container>
+        <SectionHeader
+          eyebrow="Why Choose Us"
+          title="Built on Quality. Trusted for Craftsmanship."
+          description="Every project is completed with care, precision and attention to detail. Whether it's a full bathroom renovation or a simple splashback, the same high standards apply."
+        />
 
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {features.map((feature) => (
@@ -61,7 +53,7 @@ export default function WhyChoose() {
             >
               <div className="mb-5 h-1 w-12 rounded bg-[#B08D57]" />
 
-              <h3 className="mb-4 text-2xl font-serif text-white">
+              <h3 className="mb-4 font-serif text-2xl text-white">
                 {feature.title}
               </h3>
 
@@ -71,7 +63,7 @@ export default function WhyChoose() {
             </div>
           ))}
         </div>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }

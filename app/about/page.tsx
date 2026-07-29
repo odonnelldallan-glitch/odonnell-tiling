@@ -8,55 +8,71 @@ export default function AboutPage() {
       <Navbar />
 
       <main>
-        <section className="bg-[#1F1F1F] py-28">
+        <section className="bg-[#1F1F1F] py-28 md:py-32">
           <div className="mx-auto max-w-5xl px-6 text-center">
-            <p className="mb-3 text-sm uppercase tracking-[0.3em] text-[#B08D57]">
+            <p className="mb-4 text-sm uppercase tracking-[0.35em] text-[#B08D57]">
               About O'Donnell Tiling
             </p>
 
-            <h1 className="mb-8 font-serif text-5xl text-white md:text-6xl">
+            <h1 className="mb-8 font-serif text-5xl leading-tight text-white md:text-6xl">
               Built on Experience.
               <br />
               Driven by Quality.
             </h1>
 
             <p className="mx-auto max-w-3xl text-lg leading-8 text-gray-300">
-              With over 10 years of professional experience, O'Donnell Tiling
-              delivers premium wall and floor tiling throughout Sligo and the
-              surrounding counties. Every project is completed with precision,
+              O'Donnell Tiling provides professional wall and floor tiling
+              throughout Sligo and the surrounding counties. With more than a
+              decade of experience, every project is completed with precision,
               reliability and genuine pride in the finished result.
             </p>
           </div>
         </section>
 
-        <section className="bg-white py-24">
-          <div className="mx-auto grid max-w-7xl gap-16 px-6 lg:grid-cols-2 lg:items-center">
+        <section className="bg-white py-24 md:py-32">
+          <div className="mx-auto grid max-w-7xl gap-20 px-6 lg:grid-cols-2 lg:items-center">
             <div>
-              <h2 className="mb-6 font-serif text-4xl text-[#1F1F1F]">
-                Craftsmanship Comes First
+              <p className="mb-3 text-sm uppercase tracking-[0.3em] text-[#B08D57]">
+                Our Approach
+              </p>
+
+              <h2 className="mb-8 font-serif text-4xl text-[#1F1F1F] md:text-5xl">
+                Quality workmanship on every job.
               </h2>
 
-              <p className="mb-6 leading-8 text-gray-600">
-                O'Donnell Tiling was built on one simple principle: every job
-                deserves the same level of care, whether it's a kitchen
-                splashback or a complete luxury bathroom.
-              </p>
+              <div className="space-y-6 text-lg leading-8 text-gray-600">
+                <p>
+                  O'Donnell Tiling was built on one simple principle: every job
+                  deserves the same level of care, whether it's a kitchen
+                  splashback or a complete bathroom renovation.
+                </p>
 
-              <p className="mb-6 leading-8 text-gray-600">
-                We specialise in bathrooms, wet rooms, wall tiling, floor
-                tiling, large-format porcelain and modern finishes for homes
-                across the west of Ireland.
-              </p>
+                <p>
+                  We specialise in bathrooms, wet rooms, wall tiling, floor
+                  tiling, large-format porcelain and modern finishes, delivering
+                  work that's built to last and finished to a high standard.
+                </p>
 
-              <p className="leading-8 text-gray-600">
-                From the first consultation through to the final clean-up,
-                quality workmanship, reliability and attention to detail are at
-                the heart of everything we do.
-              </p>
+                <p>
+                  From the first conversation through to the final clean-up, you
+                  can expect honest advice, reliable communication and attention
+                  to every detail. The goal is simple: a finish you'll be proud
+                  of for years to come.
+                </p>
+              </div>
             </div>
 
-            <div className="flex aspect-square items-center justify-center rounded-3xl bg-gray-200 text-gray-500">
-              Professional Photo of Paul
+            <div className="flex aspect-square flex-col items-center justify-center rounded-3xl border border-gray-200 bg-gray-100 p-10 text-center">
+              <div className="mb-6 h-16 w-16 rounded-full bg-[#B08D57]/15" />
+
+              <h3 className="mb-3 font-serif text-2xl text-[#1F1F1F]">
+                Professional Photo
+              </h3>
+
+              <p className="max-w-sm leading-7 text-gray-500">
+                A professional photograph of Paul will be added here before
+                launch to help customers put a face to the business.
+              </p>
             </div>
           </div>
         </section>

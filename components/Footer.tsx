@@ -3,41 +3,51 @@ export default function Footer() {
 
   return (
     <footer className="bg-black text-gray-400">
-      <div className="mx-auto max-w-7xl px-6 py-16">
-        <div className="grid gap-12 md:grid-cols-3">
+      <div className="mx-auto max-w-7xl px-6 py-20">
+        <div className="grid gap-14 md:grid-cols-3">
           <div>
-            <h3 className="mb-4 font-serif text-2xl text-white">
+            <h3 className="mb-2 font-serif text-3xl text-white">
               O'Donnell Tiling
             </h3>
 
-            <p className="leading-7">
+            <div className="mb-6 h-1 w-14 rounded bg-[#B08D57]" />
+
+            <p className="leading-8 text-gray-400">
               Premium wall and floor tiling throughout Sligo and the surrounding
-              counties. Bathrooms, wet rooms, kitchens and large format tiles
-              installed with precision and care.
+              counties. Bathrooms, wet rooms, kitchens and large-format tiles
+              installed with precision, care and attention to detail.
             </p>
           </div>
 
           <div>
-            <h3 className="mb-4 font-serif text-xl text-white">
+            <h3 className="mb-2 font-serif text-2xl text-white">
               Services
             </h3>
 
-            <ul className="space-y-2">
-              <li>Bathrooms</li>
-              <li>Wet Rooms</li>
-              <li>Wall Tiling</li>
-              <li>Floor Tiling</li>
-              <li>Kitchen Splashbacks</li>
-              <li>Large Format Tiles</li>
+            <div className="mb-6 h-1 w-14 rounded bg-[#B08D57]" />
+
+            <ul className="space-y-3">
+              <li className="transition hover:text-white">Bathrooms</li>
+              <li className="transition hover:text-white">Wet Rooms</li>
+              <li className="transition hover:text-white">Wall Tiling</li>
+              <li className="transition hover:text-white">Floor Tiling</li>
+              <li className="transition hover:text-white">
+                Kitchen Splashbacks
+              </li>
+              <li className="transition hover:text-white">
+                Large Format Tiles
+              </li>
             </ul>
           </div>
 
           <div>
-            <h3 className="mb-4 font-serif text-xl text-white">
+            <h3 className="mb-2 font-serif text-2xl text-white">
               Contact
             </h3>
 
-            <ul className="space-y-3">
+            <div className="mb-6 h-1 w-14 rounded bg-[#B08D57]" />
+
+            <ul className="space-y-4">
               <li>Sligo, Ireland</li>
 
               <li>
@@ -63,12 +73,15 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-16 border-t border-white/10 pt-8 text-center text-sm">
-          <p>© {year} O'Donnell Tiling. All Rights Reserved.</p>
+        <div className="mt-20 border-t border-white/10 pt-8">
+          <div className="flex flex-col items-center justify-between gap-4 text-center text-sm text-gray-500 md:flex-row">
+            <p>© {year} O'Donnell Tiling. All Rights Reserved.</p>
 
-          <p className="mt-2 text-gray-500">
-            Designed & Developed by West Operations
-          </p>
+            <p>
+              Designed & Developed by{" "}
+              <span className="text-[#B08D57]">West Operations</span>
+            </p>
+          </div>
         </div>
       </div>
     </footer>
